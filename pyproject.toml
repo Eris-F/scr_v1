@@ -1,0 +1,21 @@
+[project]
+name = "teams-scraper"
+version = "0.1.0"
+description = "Minimal Microsoft Teams scraper using Playwright + Graph API"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.40",
+    "httpx>=0.27",
+    "pydantic>=2.0",
+    "pyjwt>=2.8",
+    "typer>=0.12",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/teams_scraper"]

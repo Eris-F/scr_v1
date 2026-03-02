@@ -1,0 +1,6 @@
+output_dir: "./data"
+auth_dir: "./auth"
+teams_filter: []  # empty = all teams, or list team IDs to filter
+download_attachments: true
+download_files: true
+include_assignments: true  # tries Education API first, falls back to drive files

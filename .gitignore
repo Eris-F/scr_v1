@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Auth tokens and sessions
+auth/
+
+# Scraped data
+data/
+
+# Docs (local only)
+docs/
+
+# Debug scripts
+debug_*.py
+debug_*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
