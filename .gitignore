@@ -11,9 +11,6 @@ auth/
 # Scraped data
 data/
 
-# Docs (local only)
-docs/
-
 # Debug scripts
 debug_*.py
 debug_*.json
